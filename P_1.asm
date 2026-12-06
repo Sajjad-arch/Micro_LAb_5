@@ -1,7 +1,7 @@
 
-; enter 1st ticket price
-; enter 2nd ticket price
-; total ticket price : 56
+; enter 1st ticket price 34
+; enter 2nd ticket price 25
+; total ticket price : 59
 
 .model small
 .stack 100h
